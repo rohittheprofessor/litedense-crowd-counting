@@ -1,0 +1,5 @@
+part,split,images,people,min_count,mean_count,max_count,mean_w,mean_h,non_rgb,oob_points
+A,test,182,78970,66,433.9,2256,861.9,574.5,9,108
+A,train,300,162707,33,542.4,3139,872.2,598.3,11,294
+B,test,316,39208,9,124.1,539,1024.0,768.0,0,87
+B,train,400,49280,12,123.2,578,1024.0,768.0,0,129

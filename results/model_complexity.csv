@@ -1,0 +1,6 @@
+model,params,pretrained_source,GMACs_512x512,GMACs_640x360,GMACs_1280x720,GMACs_1920x1080
+CSRNet,16263489,torchvision VGG16_Weights.IMAGENET1K_V1 (first 10 conv layers of VGG-16),108.264,95.154,380.614,856.382
+LiteDense (no context)  [A1/A3],862889,torchvision MobileNet_V3_Large_Weights.IMAGENET1K_V1 (features[:13]),1.093,0.969,3.842,8.668
+"LiteDense (context 1,2,3) [A2/A4]",893897,torchvision MobileNet_V3_Large_Weights.IMAGENET1K_V1 (features[:13]),1.22,1.08,4.289,9.673
+LiteDense (+ECA) [A5],893900,torchvision MobileNet_V3_Large_Weights.IMAGENET1K_V1 (features[:13]),1.22,1.08,4.289,9.673
+"LiteDense (context 1,1,1) [A6]",893897,torchvision MobileNet_V3_Large_Weights.IMAGENET1K_V1 (features[:13]),1.22,1.08,4.289,9.673

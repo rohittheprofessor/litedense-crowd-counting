@@ -1,0 +1,5 @@
+run,model,lr,epochs_done,best_val_MAE,best_val_RMSE,best_epoch,mean_val_MAE_last_50_epochs,finished
+lrsel_litedense_dm_A_lr1e-4,litedense,0.0001,200,84.82,168.51,45,99.95,True
+lrsel_litedense_dm_A_lr5e-4,litedense,0.0005,200,95.79,166.84,35,116.24,True
+lrsel_csrnet_dm_A_lr1e-5,csrnet,1e-05,200,94.91,184.58,90,107.29,True
+lrsel_csrnet_dm_A_lr5e-5,csrnet,5e-05,200,88.22,146.99,165,100.61,True

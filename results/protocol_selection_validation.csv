@@ -1,0 +1,9 @@
+run,model,schedule,lr,best_epoch,val_MAE,CI95,val_RMSE,mean_val_MAE_last_50_ep,epochs_done
+lrsel_litedense_dm_A_lr1e-4,litedense,constant,0.0001,45,84.86,"[42.2, 144.1]",168.54,99.95,200
+lrsel_litedense_dm_A_lr5e-4,litedense,constant,0.0005,35,95.78,"[55.7, 150.8]",166.82,116.24,200
+lrsel_csrnet_dm_A_lr1e-5,csrnet,constant,1e-05,90,94.91,"[47.2, 157.4]",184.58,107.29,200
+lrsel_csrnet_dm_A_lr5e-5,csrnet,constant,5e-05,165,88.22,"[51.7, 134.1]",146.99,100.61,200
+lrsel_litedense_dm_A_cos_lr1e-4,litedense,cosine,0.0001,40,87.89,"[46.3, 142.0]",161.65,90.71,200
+lrsel_litedense_dm_A_cos_lr2e-4,litedense,cosine,0.0002,80,84.99,"[44.9, 138.6]",157.86,106.88,200
+lrsel_csrnet_dm_A_cos_lr5e-5,csrnet,cosine,5e-05,70,85.3,"[40.6, 141.1]",165.82,95.58,200
+lrsel_csrnet_dm_A_cos_lr1e-4,csrnet,cosine,0.0001,95,91.11,"[45.1, 148.2]",171.21,98.6,200

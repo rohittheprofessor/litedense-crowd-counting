@@ -1,0 +1,4 @@
+epochs,LiteDense h/run,CSRNet h/run,Tier1 GPU-h (9 LiteDense + 6 CSRNet)
+200,0.43,0.9,9.3
+300,0.65,1.36,14.0
+400,0.87,1.81,18.7

@@ -1,0 +1,32 @@
+{
+ "model_only": {
+  "warm": 50,
+  "iters": 300,
+  "reduced_to_budget_s": 20,
+  "min_iters": 20,
+  "timer": "CUDA events",
+  "stat": "median, IQR"
+ },
+ "end_to_end": {
+  "warm": 20,
+  "iters": 200,
+  "reduced_to_budget_s": 30,
+  "min_iters": 20,
+  "batch": 1,
+  "source": "validation images, JPEG q90 in memory",
+  "includes": [
+   "JPEG decode",
+   "resize",
+   "normalise",
+   "H2D copy",
+   "forward",
+   "count to host"
+  ]
+ },
+ "cpu": {
+  "precision": "FP32",
+  "batch": 1
+ },
+ "cudnn_benchmark": true,
+ "autocast_fp16": true
+}

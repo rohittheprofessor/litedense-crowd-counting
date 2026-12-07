@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LiteDense: Lightweight Real-Time Crowd Density Estimation with Multi-Seed Evaluation and End-to-End Latency Analysis (code and results)"
+authors:
+  - family-names: Singh
+    given-names: Rohit Kumar
+    affiliation: "Department of Computer Science & Engineering, Moradabad Institute of Technology, Moradabad, India"
+  - family-names: Sahu
+    given-names: Rakesh
+    affiliation: "School of Computer Science Engineering, Bennett University, Greater Noida, India"
+  - family-names: Singh
+    given-names: Manoj Kumar
+    affiliation: "Department of Data Science & Engineering, Manipal University Jaipur, Jaipur, India"
+    email: manoj.singh@jaipur.manipal.edu
+license: MIT
+repository-code: "https://github.com/rohittheprofessor/litedense-crowd-counting"
+date-released: 2026-12-07
+keywords:
+  - crowd counting
+  - density estimation
+  - lightweight convolutional networks
+  - real-time inference
+  - reproducibility

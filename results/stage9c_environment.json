@@ -1,0 +1,53 @@
+{
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "cudnn": 92700,
+ "python": "3.13.16",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+ "cpu_threads_visible": 2,
+ "gpu": "Tesla T4",
+ "gpu_mem_GB": 15.6,
+ "driver": "580.82.07",
+ "video_source": "video file 12269404_2320_1080_30fps.mp4",
+ "clips": {
+  "720p": {
+   "codec_name": "h264",
+   "width": 1280,
+   "height": 720,
+   "avg_frame_rate": "30/1",
+   "bit_rate": "7002674",
+   "nb_read_frames": "331"
+  },
+  "1080p": {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "avg_frame_rate": "30/1",
+   "bit_rate": "12244763",
+   "nb_read_frames": "331"
+  }
+ },
+ "tensorrt_check": [
+  {
+   "model": "LiteDense A4",
+   "clip": "720p",
+   "error": "AttributeError: type object 'tensorrt_bindings.tensorrt.BuilderFlag' has no attribute 'FP16'"
+  },
+  {
+   "model": "LiteDense A4",
+   "clip": "1080p",
+   "error": "AttributeError: type object 'tensorrt_bindings.tensorrt.BuilderFlag' has no attribute 'FP16'"
+  },
+  {
+   "model": "CSRNet",
+   "clip": "720p",
+   "error": "AttributeError: type object 'tensorrt_bindings.tensorrt.BuilderFlag' has no attribute 'FP16'"
+  },
+  {
+   "model": "CSRNet",
+   "clip": "1080p",
+   "error": "AttributeError: type object 'tensorrt_bindings.tensorrt.BuilderFlag' has no attribute 'FP16'"
+  }
+ ],
+ "torchcodec": "0.11.0+cu130"
+}

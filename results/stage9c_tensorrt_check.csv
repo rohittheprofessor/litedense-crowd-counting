@@ -1,0 +1,5 @@
+model,clip,tensorrt,mean_rel_count_diff_pct
+LiteDense A4,720p,11.4.0.106,0.87
+LiteDense A4,1080p,11.4.0.106,0.721
+CSRNet,720p,11.4.0.106,0.009
+CSRNet,1080p,11.4.0.106,0.009

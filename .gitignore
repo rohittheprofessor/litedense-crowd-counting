@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+# datasets, checkpoints and run state are never committed
+data/
+data_raw/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mp4
+crowd_density_project/

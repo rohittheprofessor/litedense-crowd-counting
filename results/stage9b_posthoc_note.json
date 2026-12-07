@@ -1,0 +1,9 @@
+{
+ "status": "post-hoc follow-up, decided after the Stage 9 H4 result (H4 not met); does not replace H4",
+ "change": "JPEG decode (torchvision.io.decode_jpeg on CUDA), bilinear antialiased resize and normalisation on GPU",
+ "unchanged": "models (seed-1 Part A best.pt), validation frames (JPEG q90), warm-up/iterations rule, timing points",
+ "torchvision": "0.26.0+cu130",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4",
+ "run_at_utc": "2026-10-26T04:40:41"
+}

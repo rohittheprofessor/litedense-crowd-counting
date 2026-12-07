@@ -1,0 +1,32 @@
+{
+ "collapse_rule": "val mean(pred)/mean(gt) < 0.1",
+ "protocol_sha256": "2a9a7b1561e4efc86a3d10a3a4cddeb10dd4c3e1dbe1cf3887b6c4cbcd233196",
+ "amendments_sha256": "24d7e22b472cc94e20abb4fae833a59f475e2974c73353a6a7ef90bc1395df9c",
+ "stage": "Q",
+ "flags": {
+  "rev_R2_Q_A4_s1": false,
+  "rev_R2_Q_C-DM_s1": false,
+  "rev_R2_Q_C-L2-FIX_s1": false,
+  "rev_R2_Q_MC-DM_s1": false,
+  "rev_R2_Q_A4_s2": false,
+  "rev_R2_Q_C-DM_s2": false,
+  "rev_R2_Q_C-L2-FIX_s2": false,
+  "rev_R2_Q_MC-DM_s2": false,
+  "rev_R2_Q_A4_s3": false,
+  "rev_R2_Q_C-DM_s3": false,
+  "rev_R2_Q_C-L2-FIX_s3": false,
+  "rev_R2_Q_MC-DM_s3": false,
+  "rev_R2_Q_A4_s4": false,
+  "rev_R2_Q_C-DM_s4": false,
+  "rev_R2_Q_C-L2-FIX_s4": false,
+  "rev_R2_Q_MC-DM_s4": false,
+  "rev_R2_Q_A4_s5": false,
+  "rev_R2_Q_C-DM_s5": false,
+  "rev_R2_Q_C-L2-FIX_s5": false,
+  "rev_R2_Q_MC-DM_s5": false
+ },
+ "sha256": "1713907763561bf31ece90add74a69808012d72911636fc2da3daa26b5ee9810",
+ "frozen_at_utc": "2026-11-13T07:18:44+00:00",
+ "revision_test_predictions_existing": 0,
+ "qnrf_test_predictions_existing": 0
+}

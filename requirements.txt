@@ -1,0 +1,14 @@
+# Core (training, evaluation, analysis)
+torch>=2.4
+torchvision>=0.19
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pillow>=10.0
+matplotlib>=3.8
+nbformat>=5.9          # only to rebuild the notebooks
+# Optional: speed measurements (versions used in the paper in brackets)
+# fvcore               # MAC counting
+# torchcodec           # [0.11] H.264 decoding on NVDEC
+# onnx                 # ONNX export
+# tensorrt             # [11.4] TensorRT FP16 engines

@@ -1,0 +1,11 @@
+{
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "cudnn": 92700,
+ "python": "3.13.16",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+ "cpu_threads_visible": 2,
+ "gpu": "Tesla T4",
+ "gpu_mem_GB": 15.6,
+ "driver": "580.82.07"
+}
